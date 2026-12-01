@@ -147,7 +147,8 @@ pnpm release promote   # ships the preview to production
 
 The preview is at
 [/react-object-calisthenics/preview/](https://arnaud-zg.github.io/react-object-calisthenics/preview/),
-and production ships after it. See what would run with `pnpm shiplane ship --dry-run`.
+and production ships after it. See what would run with `pnpm shiplane ship --dry-run`. Each pull
+request and issue a ship releases gets a comment saying where it shipped.
 
 ## License
 

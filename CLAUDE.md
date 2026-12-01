@@ -30,10 +30,14 @@ change. Tests follow the testing trophy: mostly integration tests in `src/ui`, u
 
 ## Releases: changesets, not commits
 
-Shiplane versions from `.changeset/*.md` only. Commit types (`feat`, `fix`) release nothing.
+Shiplane versions with changesets (`versioning: changesets` in `shiplane.yml`), from
+`.changeset/*.md` only: no changeset means nothing is released.
 
-- A pull request that changes the built site adds a changeset (`pnpm changeset`) for
-  `react-object-calisthenics`: one sentence, for a visitor; it becomes the changelog line.
+- A pull request that changes the built site adds a changeset for `react-object-calisthenics`
+  (`pnpm changeset`, or
+  `pnpm changeset add --patch|--minor|--major react-object-calisthenics -m "<what changed>"`), its
+  bump matching the PR title: `feat` minor, `fix` patch, `!` major (minor below 1.0). One sentence,
+  for a visitor; it becomes the changelog line.
 - No changeset for what stays out of the build: tests, repository docs, CI, tooling.
 - Never edit a `CHANGELOG.md` or a version by hand: the release pull request does it.
 - A ship goes to `/preview/` first (`BASE_PATH` set, analytics off), then `pnpm release promote`.
