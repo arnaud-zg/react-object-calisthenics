@@ -46,7 +46,7 @@ jobs:
     env:
       VITE_UMAMI_WEBSITE_ID: ${{ vars.VITE_UMAMI_WEBSITE_ID }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           ref: ${{ contains(fromJSON('["preview", "production"]'), inputs.environment) && inputs.ref || '' }}
           fetch-depth: 0
