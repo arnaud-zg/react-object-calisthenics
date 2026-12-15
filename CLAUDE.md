@@ -40,7 +40,7 @@ Shiplane versions with changesets (`versioning: changesets` in `shiplane.yml`), 
   for a visitor; it becomes the changelog line.
 - No changeset for what stays out of the build: tests, repository docs, CI, tooling.
 - Never edit a `CHANGELOG.md` or a version by hand: the release pull request does it.
-- A ship goes to `/preview/` first (`BASE_PATH` set, analytics off), then `pnpm release promote`.
+- A ship goes to `/__preview/` first (`BASE_PATH` set, analytics off), then `pnpm release promote`.
 
 ## Env
 

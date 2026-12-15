@@ -7,9 +7,7 @@ flow:
   # Release notes from @changesets/changelog-github: each line links its PR and thanks its author.
   versioning: changesets
 # A release deploys to preview; `pnpm release promote` takes it to production.
-deployApps:
-  promote:
-    - { from: preview, to: production }
+releasePath: [preview, production]
 # Follow the ship.yml run each release starts until it ends.
 watch: true
 # Each PR in a shipped version, and the issues it relates to, gets a comment saying it shipped.

@@ -2,4 +2,4 @@
 "react-object-calisthenics": patch
 ---
 
-Ship with shiplane 0.6.0-rc.6.
+Ship with shiplane 0.6.0-rc.16.
