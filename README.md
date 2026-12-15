@@ -135,20 +135,20 @@ no analytics code. Off on the preview. GitHub Actions reads it from the reposito
 ## Release
 
 With [Shiplane](https://www.npmjs.com/package/shiplane), from this machine or from GitHub Actions
-(`pnpm shiplane ship --via ci`, or Run workflow on Ship). This machine needs `gh auth login`. CI
+(`pnpm shiplane --via ci`, or Run workflow on Ship). This machine needs `gh auth login`. CI
 (`.github/workflows/ci.yml`) runs only when started by hand
 (`gh workflow run ci.yml --ref <branch>`); nothing deploys on a push.
 
 ```sh
 pnpm changeset         # in your pull request: what changed
-pnpm release           # on main: opens the release PR; once merged, ships the preview
-pnpm release promote   # ships the preview to production
+pnpm release           # on main: ships a test version to the preview
+pnpm release promote   # opens the release PR; once merged, ships to production
 ```
 
 The preview is at
-[/react-object-calisthenics/preview/](https://arnaud-zg.github.io/react-object-calisthenics/preview/),
-and production ships after it. See what would run with `pnpm shiplane ship --dry-run`. Each pull
-request and issue a ship releases gets a comment saying where it shipped.
+[/react-object-calisthenics/__preview/](https://arnaud-zg.github.io/react-object-calisthenics/__preview/),
+and production ships after it. See what would run with `pnpm shiplane --dry-run`. Each pull request
+and issue a ship releases gets a comment saying where it shipped.
 
 ## License
 
