@@ -1,0 +1,1 @@
+import{t as e}from"./ShoppingCartPage-CXFt3PiW.js";import"./shopping-cart-DCunpwFg.js";var t=e;export{t as component};
