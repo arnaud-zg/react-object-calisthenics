@@ -1,12 +1,14 @@
 engineStrict: true
 
 minimumReleaseAgeExclude:
-  - "@shiplane/changesets@0.6.0-rc.24"
-  - "@shiplane/git@0.6.0-rc.24"
-  - "@shiplane/github-pages@0.6.0-rc.24"
-  - "@shiplane/github@0.6.0-rc.24"
-  - shiplane@0.6.0-rc.24
+  - "@shiplane/changesets@0.6.0-rc.36"
+  - "@shiplane/git@0.6.0-rc.36"
+  - "@shiplane/github-pages@0.6.0-rc.36"
+  - "@shiplane/github@0.6.0-rc.36"
+  - shiplane@0.6.0-rc.36
   - "@arnaud-zg/configs@0.6.0"
+  - "@maturity-score/git@0.7.1"
+  - maturity-score@0.7.1
 
 allowBuilds:
   # Its install script only adds the git hooks, which `pnpm install` does through `prepare`.
