@@ -234,8 +234,8 @@ importers:
         version: 5.1.0(@types/react@19.3.0)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     devDependencies:
       '@arnaud-zg/configs':
-        specifier: 0.4.0
-        version: 0.4.0(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))(@commitlint/config-conventional@21.2.4)(@eslint/js@9.39.5)(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.1)(supports-color@9.4.0))(eslint-config-prettier@10.1.8(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react-hooks@5.2.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(lefthook@2.2.3)(prettier-plugin-packagejson@3.1.0(prettier@3.10.1))(prettier@3.10.1)(remark-cli@12.0.1(supports-color@9.4.0))(remark-frontmatter@5.0.0(supports-color@9.4.0))(remark-gfm@4.0.1(supports-color@9.4.0))(remark-preset-lint-recommended@7.0.1(supports-color@9.4.0))(typescript-eslint@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(supports-color@9.4.0)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: 0.6.0
+        version: 0.6.0(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))(@commitlint/config-conventional@21.2.4)(@eslint/js@9.39.5)(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.1)(supports-color@9.4.0))(eslint-config-prettier@10.1.8(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react-hooks@5.2.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(lefthook@2.2.3)(prettier-plugin-packagejson@3.1.0(prettier@3.10.1))(prettier@3.10.1)(remark-cli@12.0.1(supports-color@9.4.0))(remark-frontmatter@5.0.0(supports-color@9.4.0))(remark-gfm@4.0.1(supports-color@9.4.0))(remark-preset-lint-recommended@7.0.1(supports-color@9.4.0))(typescript-eslint@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(supports-color@9.4.0)(typescript@6.0.3))(typescript@6.0.3)
       '@changesets/changelog-github':
         specifier: ^1.0.1
         version: 1.0.1
@@ -359,8 +359,8 @@ packages:
   '@adobe/css-tools@4.5.0':
     resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
 
-  '@arnaud-zg/configs@0.4.0':
-    resolution: {integrity: sha512-ikyCJV+1DGExQZXpxFrw7AsGqH129W7wx+Xks6mnVQwndkA+zwFEqGT1ViY9HAQEOEW5GRy4faBLtftFzanKWQ==}
+  '@arnaud-zg/configs@0.6.0':
+    resolution: {integrity: sha512-wWPZRv4yqSYe7zzLph2oHbNnRLkXZITmLZ1MWpS6UGeSQAmvICxas3slOuoeaW5UkAnnBqFv4uc/sKRcGgb4Ng==}
     engines: {node: '>=22', pnpm: '>=10.10.0'}
     peerDependencies:
       '@commitlint/cli': ^21.2.1
@@ -4352,7 +4352,7 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
-  '@arnaud-zg/configs@0.4.0(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))(@commitlint/config-conventional@21.2.4)(@eslint/js@9.39.5)(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.1)(supports-color@9.4.0))(eslint-config-prettier@10.1.8(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react-hooks@5.2.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(lefthook@2.2.3)(prettier-plugin-packagejson@3.1.0(prettier@3.10.1))(prettier@3.10.1)(remark-cli@12.0.1(supports-color@9.4.0))(remark-frontmatter@5.0.0(supports-color@9.4.0))(remark-gfm@4.0.1(supports-color@9.4.0))(remark-preset-lint-recommended@7.0.1(supports-color@9.4.0))(typescript-eslint@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(supports-color@9.4.0)(typescript@6.0.3))(typescript@6.0.3)':
+  '@arnaud-zg/configs@0.6.0(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))(@commitlint/config-conventional@21.2.4)(@eslint/js@9.39.5)(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.1)(supports-color@9.4.0))(eslint-config-prettier@10.1.8(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react-hooks@5.2.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint-plugin-react@7.37.5(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0)))(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(lefthook@2.2.3)(prettier-plugin-packagejson@3.1.0(prettier@3.10.1))(prettier@3.10.1)(remark-cli@12.0.1(supports-color@9.4.0))(remark-frontmatter@5.0.0(supports-color@9.4.0))(remark-gfm@4.0.1(supports-color@9.4.0))(remark-preset-lint-recommended@7.0.1(supports-color@9.4.0))(typescript-eslint@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@9.4.0))(supports-color@9.4.0)(typescript@6.0.3))(typescript@6.0.3)':
     optionalDependencies:
       '@commitlint/cli': 21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3)
       '@commitlint/config-conventional': 21.2.4
