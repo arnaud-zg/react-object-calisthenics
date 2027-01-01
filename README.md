@@ -141,8 +141,8 @@ With [Shiplane](https://www.npmjs.com/package/shiplane), from this machine or fr
 
 ```sh
 pnpm changeset         # in your pull request: what changed
-pnpm release           # on main: ships a test version to the preview
-pnpm release promote   # opens the release PR; once merged, ships to production
+pnpm release           # on main: opens and merges the release PR, then ships to the preview
+pnpm release promote   # ships that same version to production
 ```
 
 The preview is at
