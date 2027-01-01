@@ -258,17 +258,17 @@ importers:
         specifier: 1.65.1
         version: 1.65.1
       '@shiplane/changesets':
-        specifier: 0.6.0-rc.46
-        version: 0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))
+        specifier: 0.6.0-rc.47
+        version: 0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))
       '@shiplane/git':
-        specifier: 0.6.0-rc.46
-        version: 0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))
+        specifier: 0.6.0-rc.47
+        version: 0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))
       '@shiplane/github':
-        specifier: 0.6.0-rc.46
-        version: 0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))
+        specifier: 0.6.0-rc.47
+        version: 0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))
       '@shiplane/github-pages':
-        specifier: 0.6.0-rc.46
-        version: 0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))
+        specifier: 0.6.0-rc.47
+        version: 0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))
       '@tanstack/react-router-devtools':
         specifier: ^1.167.1
         version: 1.167.4(@tanstack/react-router@1.170.46(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tanstack/router-core@1.171.39)(csstype@3.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -339,8 +339,8 @@ importers:
         specifier: ^7.0.1
         version: 7.0.1(supports-color@9.4.0)
       shiplane:
-        specifier: 0.6.0-rc.46
-        version: 0.6.0-rc.46(vitest@4.1.12)
+        specifier: 0.6.0-rc.48
+        version: 0.6.0-rc.48(vitest@4.1.12)
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
@@ -1352,25 +1352,25 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@shiplane/changesets@0.6.0-rc.46':
-    resolution: {integrity: sha512-L14tl6QKLvpIq+PtWX+rxF+E5kkrAmEHYuUO+yVXOB+cVpWfim+IZCk1p5tr+zoUejluZCRocesUtBbf081YPg==}
+  '@shiplane/changesets@0.6.0-rc.47':
+    resolution: {integrity: sha512-2B1rDWVfxJ5KQoYh4ACaXhaoaEIGMEpMA0/TueEZHgOXSFVhzK+8gwig3Ejuw8D/aljd4n9K5trq8nfN5Rdd6A==}
     peerDependencies:
-      shiplane: ^0.6.0-rc.46
+      shiplane: ^0.6.0-rc.47
 
-  '@shiplane/git@0.6.0-rc.46':
-    resolution: {integrity: sha512-XTNx9i1Zwyq1Wrv7WqyMozuWrhnhPQrEiybkuNN9TTKovjHNa57qhR8MnUrMQBYigkOXMhdXGsS47sveyuztaA==}
+  '@shiplane/git@0.6.0-rc.47':
+    resolution: {integrity: sha512-GSXu1LMvanr5yZwL/FK8BFN42tWBFgIvSDDh9e9gYg55rWM/kadAYSFyIL5sDlDmUxfH4LgsgbvqzWPf9Jvp6g==}
     peerDependencies:
-      shiplane: ^0.6.0-rc.46
+      shiplane: ^0.6.0-rc.47
 
-  '@shiplane/github-pages@0.6.0-rc.46':
-    resolution: {integrity: sha512-cW2k8y7TOc0nWVInSK5VW5qJ7ziDGNZNDll7XX984Nh//3wg5DXvMoC+IV5v7lGUzi/C3b6Fx4ppPJivfrX2OA==}
+  '@shiplane/github-pages@0.6.0-rc.47':
+    resolution: {integrity: sha512-B2qJuqHh6LDR6jAqNgMM9QKvB4PfdewqW8+oNJQtlnH6hlmbmAUW7a2KrP59VMte2splSJELPg7ZiGzeiwSORw==}
     peerDependencies:
-      shiplane: ^0.6.0-rc.46
+      shiplane: ^0.6.0-rc.47
 
-  '@shiplane/github@0.6.0-rc.46':
-    resolution: {integrity: sha512-jV4R4vPS6Zw0HoJjOhQYxrpkO+dvZcNlLR/G9ZcQTlI5JFpPUbSxpr8JRlzRKyDDIzg4K36yO6Q8hHnxNlsyGw==}
+  '@shiplane/github@0.6.0-rc.47':
+    resolution: {integrity: sha512-UHmUA3T2MXyXd7BRz/QImCZHaNZY04AUsqW0vbzwUrE0VbgzMlYsmbJO3yvEIyM/xQjzgdN/F+NXadpDEvr08A==}
     peerDependencies:
-      shiplane: ^0.6.0-rc.46
+      shiplane: ^0.6.0-rc.47
 
   '@simple-libs/child-process-utils@2.0.0':
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
@@ -3732,8 +3732,8 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
-  shiplane@0.6.0-rc.46:
-    resolution: {integrity: sha512-I0AHpJqWil7YAzN5Xjx6Kz4iNs7TgYP7QzXH4ZgIK9wRQofrnsa8Aalu+x5pr/4G7CoPU6V02Hds8Fu3n/atRw==}
+  shiplane@0.6.0-rc.48:
+    resolution: {integrity: sha512-iq+ZsbqTveomAvDBTCJUk7bDBgqUqeMfRo5aJ5CcgRct+e+PVAw33S/maH5FJFpnWCQaXkisO7qu3YQBh7EPmQ==}
     hasBin: true
 
   side-channel-list@1.0.1:
@@ -5319,22 +5319,22 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.63.1':
     optional: true
 
-  '@shiplane/changesets@0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))':
+  '@shiplane/changesets@0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))':
     dependencies:
       '@changesets/config': 4.1.0
-      shiplane: 0.6.0-rc.46(vitest@4.1.12)
+      shiplane: 0.6.0-rc.48(vitest@4.1.12)
 
-  '@shiplane/git@0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))':
+  '@shiplane/git@0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))':
     dependencies:
-      shiplane: 0.6.0-rc.46(vitest@4.1.12)
+      shiplane: 0.6.0-rc.48(vitest@4.1.12)
 
-  '@shiplane/github-pages@0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))':
+  '@shiplane/github-pages@0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))':
     dependencies:
-      shiplane: 0.6.0-rc.46(vitest@4.1.12)
+      shiplane: 0.6.0-rc.48(vitest@4.1.12)
 
-  '@shiplane/github@0.6.0-rc.46(shiplane@0.6.0-rc.46(vitest@4.1.12))':
+  '@shiplane/github@0.6.0-rc.47(shiplane@0.6.0-rc.48(vitest@4.1.12))':
     dependencies:
-      shiplane: 0.6.0-rc.46(vitest@4.1.12)
+      shiplane: 0.6.0-rc.48(vitest@4.1.12)
 
   '@simple-libs/child-process-utils@2.0.0':
     dependencies:
@@ -8162,7 +8162,7 @@ snapshots:
 
   shell-quote@1.12.0: {}
 
-  shiplane@0.6.0-rc.46(vitest@4.1.12):
+  shiplane@0.6.0-rc.48(vitest@4.1.12):
     dependencies:
       '@clack/prompts': 1.9.0
       '@maturity-score/git': 0.8.1(maturity-score@0.8.1(vitest@4.1.12))
