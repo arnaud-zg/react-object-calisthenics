@@ -9,10 +9,8 @@ flow:
     use: changesets
     with: { line: compact, thanks: none, headings: impact }
 # A release deploys to preview; `pnpm release promote` takes it to production.
-# autoRelease: once you start a release, its release PR is merged with no review.
-releasePath:
-  - { name: preview, autoRelease: true }
-  - { name: production, autoRelease: true }
+# Each step has autoRelease: once you start a release, its release PR is merged with no review.
+releasePath: preview-first
 # Follow the ship.yml run each release starts until it ends.
 watch: true
 # Each PR in a shipped version, and the issues it relates to, gets a comment saying it shipped.
